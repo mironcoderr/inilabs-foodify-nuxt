@@ -1,0 +1,809 @@
+<template>
+    <!--==============================
+            HERO PART START       
+    ===============================-->
+    <section class="mt-34 md:mt-44 mb-20">
+        <div class="mt-20 max-w-[715px]! container">
+            <h1 class="text-3xl md:text-[48px] font-bold text-center leading-tight mb-6">Run Your <span
+                    class="text-primary">Restaurant Business </span>Smarter with Foodify</h1>
+        </div>
+        <div class="bg-[url('/images/flat-background.png')] bg-cover bg-no-repeat bg-center">
+            <p class="text-base md:text-lg font-normal text-center max-w-[580px]! w-full mx-auto mb-8 container">
+                All-in-one SaaS platform for food businesses—POS, online ordering, kitchen display, takeaway, and more.
+                No hassles. Start in minutes.</p>
+            <div class="flex gap-6 flex-wrap justify-center pb-12">
+                <button
+                    class="px-5 h-14 bg-linear-to-r from-primary to-secondary rounded-full font-bold text-base text-white shadow-linear">Start
+                    Your Journey</button>
+                <button
+                    class="ltr:pl-3 rtl:pr-3 ltr:pr-5 rtl:pl-5 h-14 bg-[#FFF4F0] rounded-full font-bold text-base text-primary flex gap-2 items-center justify-start">
+                    <i
+                        class="icon-play w-8 h-8 text-white before:h-full rounded-full bg-[#FF8B62] before:flex before:justify-center before:items-center"></i>
+                    Watch Video
+                </button>
+            </div>
+        </div>
+        <div data-modal="#video" class="max-w-[715px]! w-full mx-auto rounded-3xl relative container">
+            <img class="w-full h-full rounded-3xl aspect-video" src="/images/Sub Container.png" alt="">
+            <button data-modal="#primary"
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white/60 backdrop-blur-md w-16 md:w-20 h-16 md:h-20 rounded-full flex items-center justify-center">
+                <i class="icon-play text-3xl md:text-4xl text-primary"></i>
+            </button>
+        </div>
+    </section>
+    <!--==============================
+            HERO PART END       
+    ===============================-->
+
+    <!--==============================
+        TRUSTED PARTNER PART START       
+    ===============================-->
+    <section class="container mb-20">
+        <h6 class="text-lg font-medium mb-8 text-center">Trusted by 100+ Restaurants & Cafes</h6>
+        <ClientOnly>
+            <swiper-container slides-per-view="auto" looped-slides="10" space-between="30" speed="500" loop="true"
+                autoplay="true">
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/dominos.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/inout.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/hardrock.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/kfc.png" alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/mcdonalds.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/papajohns.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/wendys.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/dominos.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/hardrock.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/dominos.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/inout.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/hardrock.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/kfc.png" alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/mcdonalds.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/papajohns.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/wendys.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/dominos.png"
+                        alt="partner"></swiper-slide>
+                <swiper-slide class="w-fit"><img class="h-9" src="/images/partner/hardrock.png"
+                        alt="partner"></swiper-slide>
+            </swiper-container>
+        </ClientOnly>
+    </section>
+    <!--==============================
+        TRUSTED PARTNER PART END       
+    ===============================-->
+
+    <!--==============================
+          FEATURES PART START       
+    ===============================-->
+    <section class="container mb-20">
+        <div class="max-w-[716px] w-full mx-auto mb-16 md:mb-20">
+            <h2 class="text-3xl/tight md:text-[40px]/12.5 font-bold mb-4 text-center"><span class="text-primary">Tired
+                    of Juggling </span>Multiple Systems?</h2>
+            <p class="text-base md:text-lg text-paragraph text-center">Foodify replaces your patchwork of apps with one
+                streamlined SaaS platform that does it all—whether you run a single café or a multi-branch restaurant
+                chain.</p>
+        </div>
+        <div class="flex flex-col gap-16 md:gap-28">
+            <div
+                class="flex flex-col odd:md:flex-row even:md:flex-row-reverse items-center justify-between gap-y-8 gap-x-24">
+                <img src="/images/features/feature1.png" alt="feature-image" class="w-full max-w-md" />
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-bold leading-relaxed mb-4 md:mb-6">
+                        Smart, Reliable <span class="text-primary">POS & Billing </span>for Modern Restaurants
+                    </h3>
+                    <p class="text-base md:text-lg text-paragraph">
+                        Handle orders and payments with speed and accuracy using Foodify’s cloud-based POS system.
+                        Whether it’s dine-in, takeaway, or delivery, our intuitive interface ensures fast billing,
+                        real-time syncing, and error-free transactions—accessible from any device, anytime.
+                    </p>
+                </div>
+            </div>
+            <div
+                class="flex flex-col odd:md:flex-row even:md:flex-row-reverse items-center justify-between gap-y-8 gap-x-24">
+                <img src="/images/features/feature2.png" alt="feature-image" class="w-full max-w-md" />
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-bold leading-relaxed mb-4 md:mb-6">
+                        Zone-Based <span class="text-primary">Delivery & Takeaway </span> —All in One Platform
+                    </h3>
+                    <p class="text-base md:text-lg text-paragraph">
+                        Simplify your operations with Foodify’s built-in Delivery & Takeaway system. Manage zone-wise
+                        delivery assignments, track orders in real-time. Whether customers choose doorstep delivery or a
+                        quick pickup, Foodify ensures a smooth, efficient experience from kitchen to customer.
+                    </p>
+                </div>
+            </div>
+            <div
+                class="flex flex-col odd:md:flex-row even:md:flex-row-reverse items-center justify-between gap-y-8 gap-x-24">
+                <img src="/images/features/feature3.png" alt="feature-image" class="w-full max-w-md" />
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-bold leading-relaxed mb-4 md:mb-6">
+                        Smart<span class="text-primary"> QR Menu Ordering </span>for a Seamless Dining Experience
+                    </h3>
+                    <p class="text-base md:text-lg text-paragraph">
+                        Let your customers browse the menu, place orders, and pay—right from their phones. With
+                        Foodify’s QR code ordering system, there’s no need for printed menus or apps. It’s fast, and
+                        fully integrated with your kitchen and POS, giving guests a self-service experience while
+                        reducing staff workload.
+                    </p>
+                </div>
+            </div>
+            <div
+                class="flex flex-col odd:md:flex-row even:md:flex-row-reverse items-center justify-between gap-y-8 gap-x-24">
+                <img src="/images/features/feature4.png" alt="feature-image" class="w-full max-w-md" />
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-bold leading-relaxed mb-4 md:mb-6">
+                        Centralized<span class="text-primary"> Menu & Order Management </span> from Anywhere
+                    </h3>
+                    <p class="text-base md:text-lg text-paragraph">
+                        Easily create, customize, and manage your entire menu from one dashboard. With Foodify, you can
+                        update prices, add item variations, and organize categories in real time—across all branches.
+                        Orders flow seamlessly from customers to the kitchen, ensuring faster service for both staff and
+                        customers.
+                    </p>
+                </div>
+            </div>
+            <div
+                class="flex flex-col odd:md:flex-row even:md:flex-row-reverse items-center justify-between gap-y-8 gap-x-24">
+                <img src="/images/features/feature5.png" alt="feature-image" class="w-full max-w-md" />
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-bold leading-relaxed mb-4 md:mb-6">
+                        From Counter to Kitchen — <span class="text-primary"> Orders in Sync with KDS </span>
+                    </h3>
+                    <p class="text-base md:text-lg text-paragraph">
+                        Eliminate paper tickets and speed up kitchen efficiency with Foodify’s real-time Kitchen Display
+                        System. Orders are instantly synced from POS or customer apps to the kitchen screen. With status
+                        tracking, and auto-update features, your kitchen staff stays organized, focused, and fast.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--==============================
+          FEATURES PART END       
+    ===============================-->
+
+    <!--==============================
+       EVERYTHING NEED PART START       
+    ===============================-->
+    <section class="container mb-20">
+        <div class="max-w-[716px] w-full mx-auto mb-12 md:mb-16">
+            <h2 class="text-3xl/tight md:text-[40px]/12.5 font-bold text-center">Everything<span class="text-primary">
+                    You Need to Manage </span>Restaurant, All in One Place</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#FFE8E0] mb-6"><i
+                        class="icon-line-bag text-2xl text-primary"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Online Ordering</h3>
+                <p class="text-base text-paragraph">Let customers order from your branded app or website.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#E0E6FF] mb-6"><i
+                        class="icon-line-trash text-2xl text-[#3D63FE]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Pickup/Takeaway</h3>
+                <p class="text-base text-paragraph">Fast, reliable billing from any device—no hardware lock-in.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#E8E0FF] mb-6"><i
+                        class="icon-scan-barcode text-2xl text-[#843DFE]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">QR Menu Ordering</h3>
+                <p class="text-base text-paragraph">Let customers order from their tables with a simple scan.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#E1FFE0] mb-6"><i
+                        class="icon-line-receipt text-2xl text-[#20C703]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">POS (Point of Sale)</h3>
+                <p class="text-base text-paragraph">Fast, reliable billing from any device—no hardware lock-in.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#FFE0EA] mb-6"><i
+                        class="icon-line-kds text-2xl text-[#FE3D77]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Kitchen Display System</h3>
+                <p class="text-base text-paragraph">Digital kitchen display—organized, clear, and built for speed.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#E0F1FF] mb-6"><i
+                        class="icon-line-cds text-2xl text-[#3D9EFE]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Order Status Screen</h3>
+                <p class="text-base text-paragraph">Digital kitchen display—organized, clear, and built for speed.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#F2E0FF] mb-6"><i
+                        class="icon-monitor-mobile text-2xl text-[#9E3DFE]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Web & App Integration</h3>
+                <p class="text-base text-paragraph">Real-time order updates for a better customer experience.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#FFE8E0] mb-6"><i
+                        class="icon-money-change text-2xl text-[#FF4200]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Advanced Accounting</h3>
+                <p class="text-base text-paragraph">Seamlessly manage reservations and optimize table assignments.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#E0E6FF] mb-6"><i
+                        class="icon-line-mobile text-2xl text-[#3D63FE]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Customer & Delivery App</h3>
+                <p class="text-base text-paragraph">Accurate, professional receipts—every transaction, every time.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#FFE0EA] mb-6"><i
+                        class="icon-status-up text-2xl text-[#FE3D77]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Real-time Reporting</h3>
+                <p class="text-base text-paragraph">Streamline workforce management—schedule, monitor, and optimize.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#E0F1FF] mb-6"><i
+                        class="icon-line-wallet text-2xl text-[#3D9EFE]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Multi Payment</h3>
+                <p class="text-base text-paragraph">Gain deep business insights with comprehensive reporting tools.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white shadow-card">
+                <div class="w-12 h-12 rounded-full flex justify-center items-center bg-[#E1FFE0] mb-6"><i
+                        class="icon-line-translate text-2xl text-[#20C703]"></i></div>
+                <h3 class="text-[22px] font-bold mb-4">Multi Language</h3>
+                <p class="text-base text-paragraph">Secure, reliable, and hassle-free payment processing for your
+                    business.</p>
+            </div>
+        </div>
+    </section>
+    <!--==============================
+        EVERYTHING NEED PART END       
+    ===============================-->
+
+    <!--==============================
+        THREE STEPS PART START       
+    ===============================-->
+    <section class="container mb-20">
+        <div class="bg-[url('/images/bg.png')] bg-cover bg-no-repeat rounded-3xl p-12">
+            <h2 class="text-[26px] md:text-[40px] font-bold mb-4 leading-tight text-center">Get Started in <span
+                    class="text-primary"> 3 Steps</span></h2>
+            <p class="text-base md:text-lg text-paragraph text-center mb-12">No tech skills needed — launch your food
+                business in minutes.</p>
+            <div class="relative">
+                <img src="/images/vector/arrow-1.png" alt="step-wave-line"
+                    class="absolute z-0 left-[19%] w-auto hidden lg:block" />
+                <img src="/images/vector/arrow-2.png" alt="step-wave-line"
+                    class="absolute z-0 right-[21%] top-10 w-auto hidden lg:block" />
+                <div class="flex md:flex-row flex-col justify-around gap-y-16">
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="w-[74px] h-[74px] rounded-full bg-white shadow-card mb-6 lg:z-10 flex justify-center items-center">
+                            <img src="/images/vector/registration complete.png" alt="">
+                        </div>
+                        <h6 class="text-[22px] font-bold mb-3">Create Your Account</h6>
+                        <p class="text-base text-paragraph text-center max-w-2xs">Sign up and access your dashboard
+                            instantly.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="w-[74px] h-[74px] rounded-full bg-white shadow-card mb-6 lg:z-10 flex justify-center items-center">
+                            <img src="/images/vector/registration.png" alt="">
+                        </div>
+                        <h6 class="text-[22px] font-bold mb-3">Set Up Your Business</h6>
+                        <p class="text-base text-paragraph text-center max-w-2xs">Add your food items, prices, and
+                            business info with ease.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="w-[74px] h-[74px] rounded-full bg-white shadow-card mb-6 lg:z-10 flex justify-center items-center">
+                            <img src="/images/vector/confirm order.png" alt="">
+                        </div>
+                        <h6 class="text-[22px] font-bold mb-3">Start Taking Orders</h6>
+                        <p class="text-base text-paragraph text-center max-w-2xs">You're ready to serve—online,
+                            in-store, or via delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--==============================
+         THREE STEPS PART END       
+    ===============================-->
+
+    <!--==============================
+         RESTAURANT PART START      
+    ===============================-->
+    <section class="container mb-20">
+        <h2 class="text-3xl md:text-[40px]/12.5 font-bold max-w-[716px] w-full mx-auto text-center mb-12 md:mb-16">No
+            Matter What<span class="text-primary"> Type of Restaurant </span>You Have</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Fine Dining Restaurant</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res1.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Cloud / Ghost Kitchens</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res2.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Cafés & Coffee Shops</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res3.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Multi-branch Restaurant</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res4.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Food Courts</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res5.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Bakeries & Dessert</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res6.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Juice & Smoothie Bars</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res7.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Asian Cuisine Spots</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res8.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Pizza & Burger Joints</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res9.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">BBQ & Grill Restaurants</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res10.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Food Trucks</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res11.png" alt="">
+            </div>
+            <div class="relative">
+                <div
+                    class="absolute inset-0 top-0 left-0 bg-linear-to-b from-white/0 to-black/80 rounded-2xl flex items-end justify-center p-4">
+                    <span class="text-white text-center text-sm md:text-lg font-semibold">Quick Service
+                        Restaurant</span>
+                </div>
+                <img class="w-full h-full rounded-2xl" src="/images/restaurant/res12.png" alt="">
+            </div>
+        </div>
+    </section>
+    <!--==============================
+         RESTAURANT PART END      
+    ===============================-->
+
+    <!--==============================
+           PRICING PART START      
+    ===============================-->
+    <section class="container mb-20">
+        <h2 class="text-3xl md:text-[40px]/12.5 font-bold max-w-[716px] w-full mx-auto text-center mb-3">Pick a Plan
+            That’s<span class="text-primary"> Right for You</span></h2>
+        <p class="text-base md:text-lg text-paragraph text-center max-w-[716px] w-full mx-auto mb-8">So we’re saving you
+            the hassle of hundreds of thousands of dollars and doing it all fast. But don’t worry, we’re not
+            overcharging you.</p>
+        <div class="flex flex-wrap justify-center items-center gap-4 mb-12">
+            <h3 class="text-[22px] font-semibold text-[#007FE3]">Monthly</h3>
+            <label class="cursor-pointer">
+                <div class="relative">
+                    <input type="checkbox" id="toggle" name="" class="peer sr-only">
+                    <div class="w-[60px] h-8 rounded-full bg-primary"></div>
+                    <div
+                        class="w-6 h-6 rounded-full bg-white absolute left-1 top-1 peer-checked:left-2 peer-checked:translate-x-full duration-150 transition-all">
+                    </div>
+                </div>
+            </label>
+            <h3 class="text-[22px] font-semibold text-[#007FE3]">Yearly</h3>
+            <span class="text-sm font-semibold text-primary border border-primary py-1 px-2 rounded-full">20% Off</span>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            <div
+                class="p-6 border border-[#EFF0F6] group hover:border-primary bg-white hover:bg-linear-to-b hover:from-[#FFF5F1] hover:to-white rounded-3xl">
+                <div class="pb-6 mb-6 border-b border-dashed border-paragraph">
+                    <span class="text-[22px] font-bold text-primary mb-2">Basic</span>
+                    <p class="text-sm font-medium text-paragraph">Great For Small Restaurants, Food Vendors, Bar &
+                        Lounges</p>
+                </div>
+                <h3 class="text-[40px] font-bold leading-tight mb-6">$19/month</h3>
+                <button
+                    class="w-full leading-tight text-lg font-bold py-2.5 rounded-lg text-white group-hover:shadow-grad-btn bg-linear-to-r from-primary to-secondary mb-8">Choose
+                    Plan</button>
+                <ul class="flex flex-col gap-4 list-image-[url('/images/check-mark.png')] ltr:pl-6 rtl:pr-6">
+                    <li class="text-base font-medium leading-tight">QR Code for Digital Menu</li>
+                    <li class="text-base font-medium leading-tight">Chat Support</li>
+                    <li class="text-base font-medium leading-tight">50 Menu Items</li>
+                    <li class="text-base font-medium leading-tight">Unlimited Scans</li>
+                    <li class="text-base font-medium leading-tight">Full access to QR Creation Tool</li>
+                    <li class="text-base font-medium leading-tight">Real-time Menu Update</li>
+                </ul>
+            </div>
+            <div
+                class="p-6 border border-[#EFF0F6] group hover:border-primary bg-white hover:bg-linear-to-b hover:from-[#FFF5F1] hover:to-white rounded-3xl">
+                <div class="pb-6 mb-6 border-b border-dashed border-paragraph">
+                    <span class="text-[22px] font-bold text-primary mb-2">Regular</span>
+                    <p class="text-sm font-medium text-paragraph">Great For Medium Sized Restaurants, Food Vendors, Bar
+                        & Lounges</p>
+                </div>
+                <h3 class="text-[40px] font-bold leading-tight mb-6">$35/month</h3>
+                <button
+                    class="w-full leading-tight text-lg font-bold py-2.5 rounded-lg text-white group-hover:shadow-grad-btn bg-linear-to-r from-primary to-secondary mb-8">Choose
+                    Plan</button>
+                <ul class="flex flex-col gap-4 list-image-[url('/images/check-mark.png')] ltr:pl-6 rtl:pr-6">
+                    <li class="text-base font-medium leading-tight">Everything on Basic Plan</li>
+                    <li class="text-base font-medium leading-tight">Dedicated Support</li>
+                    <li class="text-base font-medium leading-tight">100 Menu Items</li>
+                    <li class="text-base font-medium leading-tight">Integrate with POS</li>
+                    <li class="text-base font-medium leading-tight">PWA Compatible</li>
+                    <li class="text-base font-medium leading-tight">Sales Reports</li>
+                </ul>
+            </div>
+            <div
+                class="p-6 border border-[#EFF0F6] group hover:border-primary bg-white hover:bg-linear-to-b hover:from-[#FFF5F1] hover:to-white rounded-3xl">
+                <div class="pb-6 mb-6 border-b border-dashed border-paragraph">
+                    <span class="text-[22px] font-bold text-primary mb-2">Premium</span>
+                    <p class="text-sm font-medium text-paragraph">Great For Large Sized Restaurants, Food Vendors, Bar &
+                        Lounges</p>
+                </div>
+                <h3 class="text-[40px] font-bold leading-tight mb-6">$49/month</h3>
+                <button
+                    class="w-full leading-tight text-lg font-bold py-2.5 rounded-lg text-white group-hover:shadow-grad-btn bg-linear-to-r from-primary to-secondary mb-8 ">Choose
+                    Plan</button>
+                <ul class="flex flex-col gap-4 list-image-[url('/images/check-mark.png')] ltr:pl-6 rtl:pr-6">
+                    <li class="text-base font-medium leading-tight">Everything on Regular Plan</li>
+                    <li class="text-base font-medium leading-tight">Dedicated Support</li>
+                    <li class="text-base font-medium leading-tight">Unlimited Menu Items</li>
+                    <li class="text-base font-medium leading-tight">Staff Management</li>
+                    <li class="text-base font-medium leading-tight">Accept Payments Online</li>
+                    <li class="text-base font-medium leading-tight">Customer & Menu Reports</li>
+                </ul>
+            </div>
+        </div>
+        <div class="flex justify-center">
+            <a href="#" class="text-primary flex items-center gap-3 text-[22px] font-bold leading-tight">See Details
+                Pricing <i class="text-2xl icon-arrow-right"></i></a>
+        </div>
+    </section>
+    <!--==============================
+           PRICING PART END     
+    ===============================-->
+
+    <!--==============================
+        CLIENTS REVIEW PART START     
+    ===============================-->
+    <section>
+        <h2 class="text-3xl md:text-[40px]/12.5 font-bold text-center mb-12 md:mb-16">What Our Clients are Saying</h2>
+        <ClientOnly>
+            <swiper-container class="mb-20" slides-per-view="auto" looped-slides="10" space-between="30" speed="500"
+                loop="true" autoplay="true">
+                <swiper-slide class="w-fit">
+                    <div class="max-w-[346px] w-full">
+                        <div class="p-6 pt-8 shadow-card rounded-2xl">
+                            <div class="[&_i]:text-2xl mb-6 flex items-center gap-0.5">
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                            </div>
+                            <p class="text-base font-normal mb-6">The QR code ordering system has completely transformed
+                                our workflow. Orders go straight to the kitchen, reducing errors and saving us so much
+                                time during peak hours!</p>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-13 h-13 rounded-full">
+                                    <img src="/images/user/user2.png" alt="user-image" class="w-full" />
+                                </div>
+                                <div>
+                                    <h6 class="text-lg font-bold mb-2 leading-tight">Sarah L.</h6>
+                                    <p class="text-sm font-normal leading-tight">Bar & Grill</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </swiper-slide>
+                <swiper-slide class="w-fit">
+                    <div class="max-w-[346px] w-full">
+                        <div class="p-6 pt-8 shadow-card rounded-2xl">
+                            <div class="[&_i]:text-2xl mb-6 flex items-center gap-0.5">
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                            </div>
+                            <p class="text-base font-normal mb-6">The QR code ordering system has completely transformed
+                                our workflow. Orders go straight to the kitchen, reducing errors and saving us so much
+                                time during peak hours!</p>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-13 h-13 rounded-full">
+                                    <img src="/images/user/user2.png" alt="user-image" class="w-full" />
+                                </div>
+                                <div>
+                                    <h6 class="text-lg font-bold mb-2 leading-tight">Sarah L.</h6>
+                                    <p class="text-sm font-normal leading-tight">Bar & Grill</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </swiper-slide>
+                <swiper-slide class="w-fit">
+                    <div class="max-w-[346px] w-full">
+                        <div class="p-6 pt-8 shadow-card rounded-2xl">
+                            <div class="[&_i]:text-2xl mb-6 flex items-center gap-0.5">
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                            </div>
+                            <p class="text-base font-normal mb-6">The QR code ordering system has completely transformed
+                                our workflow. Orders go straight to the kitchen, reducing errors and saving us so much
+                                time during peak hours!</p>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-13 h-13 rounded-full">
+                                    <img src="/images/user/user2.png" alt="user-image" class="w-full" />
+                                </div>
+                                <div>
+                                    <h6 class="text-lg font-bold mb-2 leading-tight">Sarah L.</h6>
+                                    <p class="text-sm font-normal leading-tight">Bar & Grill</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </swiper-slide>
+                <swiper-slide class="w-fit">
+                    <div class="max-w-[346px] w-full">
+                        <div class="p-6 pt-8 shadow-card rounded-2xl">
+                            <div class="[&_i]:text-2xl mb-6 flex items-center gap-0.5">
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                            </div>
+                            <p class="text-base font-normal mb-6">The QR code ordering system has completely transformed
+                                our workflow. Orders go straight to the kitchen, reducing errors and saving us so much
+                                time during peak hours!</p>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-13 h-13 rounded-full">
+                                    <img src="/images/user/user2.png" alt="user-image" class="w-full" />
+                                </div>
+                                <div>
+                                    <h6 class="text-lg font-bold mb-2 leading-tight">Sarah L.</h6>
+                                    <p class="text-sm font-normal leading-tight">Bar & Grill</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </swiper-slide>
+                <swiper-slide class="w-fit">
+                    <div class="max-w-[346px] w-full">
+                        <div class="p-6 pt-8 shadow-card rounded-2xl">
+                            <div class="[&_i]:text-2xl mb-6 flex items-center gap-0.5">
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                            </div>
+                            <p class="text-base font-normal mb-6">The QR code ordering system has completely transformed
+                                our workflow. Orders go straight to the kitchen, reducing errors and saving us so much
+                                time during peak hours!</p>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-13 h-13 rounded-full">
+                                    <img src="/images/user/user2.png" alt="user-image" class="w-full" />
+                                </div>
+                                <div>
+                                    <h6 class="text-lg font-bold mb-2 leading-tight">Sarah L.</h6>
+                                    <p class="text-sm font-normal leading-tight">Bar & Grill</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </swiper-slide>
+                <swiper-slide class="w-fit">
+                    <div class="max-w-[346px] w-full">
+                        <div class="p-6 pt-8 shadow-card rounded-2xl">
+                            <div class="[&_i]:text-2xl mb-6 flex items-center gap-0.5">
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                            </div>
+                            <p class="text-base font-normal mb-6">The QR code ordering system has completely transformed
+                                our workflow. Orders go straight to the kitchen, reducing errors and saving us so much
+                                time during peak hours!</p>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-13 h-13 rounded-full">
+                                    <img src="/images/user/user2.png" alt="user-image" class="w-full" />
+                                </div>
+                                <div>
+                                    <h6 class="text-lg font-bold mb-2 leading-tight">Sarah L.</h6>
+                                    <p class="text-sm font-normal leading-tight">Bar & Grill</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </swiper-slide>
+                <swiper-slide class="w-fit">
+                    <div class="max-w-[346px] w-full">
+                        <div class="p-6 pt-8 shadow-card rounded-2xl">
+                            <div class="[&_i]:text-2xl mb-6 flex items-center gap-0.5">
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                            </div>
+                            <p class="text-base font-normal mb-6">The QR code ordering system has completely transformed
+                                our workflow. Orders go straight to the kitchen, reducing errors and saving us so much
+                                time during peak hours!</p>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-13 h-13 rounded-full">
+                                    <img src="/images/user/user2.png" alt="user-image" class="w-full" />
+                                </div>
+                                <div>
+                                    <h6 class="text-lg font-bold mb-2 leading-tight">Sarah L.</h6>
+                                    <p class="text-sm font-normal leading-tight">Bar & Grill</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </swiper-slide>
+                <swiper-slide class="w-fit">
+                    <div class="max-w-[346px] w-full">
+                        <div class="p-6 pt-8 shadow-card rounded-2xl">
+                            <div class="[&_i]:text-2xl mb-6 flex items-center gap-0.5">
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                                <i class="icon-fill-star text-[#F6A609]"></i>
+                            </div>
+                            <p class="text-base font-normal mb-6">The QR code ordering system has completely transformed
+                                our workflow. Orders go straight to the kitchen, reducing errors and saving us so much
+                                time during peak hours!</p>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-13 h-13 rounded-full">
+                                    <img src="/images/user/user2.png" alt="user-image" class="w-full" />
+                                </div>
+                                <div>
+                                    <h6 class="text-lg font-bold mb-2 leading-tight">Sarah L.</h6>
+                                    <p class="text-sm font-normal leading-tight">Bar & Grill</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </swiper-slide>
+            </swiper-container>
+        </ClientOnly>
+    </section>
+    <!--==============================
+        CLIENTS REVIEW PART END 
+    ===============================-->
+
+
+    <!--==============================
+              FAQ PART START      
+    ===============================-->
+    <section class="container mb-20">
+        <div class="max-w-[550px] w-full mx-auto mb-16 md:mb-20">
+            <h2 class="text-3xl md:text-[40px]/12.5 font-bold text-center mb-4">Frequently Asked<span
+                    class="text-primary"> Questions</span></h2>
+            <p class="text-base text-paragraph text-center">Do you need some help with something or do you have
+                questions on some features ?</p>
+        </div>
+        <ClientOnly>
+            <div class="flex flex-col gap-4 md:gap-6">
+
+                <div v-for="(item, index) in faqItems" :key="index"
+                    class="accordionBtn bg-[#F7F7F7] rounded-2xl p-6 cursor-pointer" @click="toggle(index)">
+                    <div class="flex justify-between gap-4 items-start w-full">
+                        <h6 class="text-lg sm:text-[22px] font-semibold leading-tight">
+                            {{ item.question }}
+                        </h6>
+
+                        <!-- Icon -->
+                        <i class="accordion-icon icon-add-circle bg-linear-to-r from-primary to-secondary bg-clip-text text-transparent text-2xl transition-all duration-300"
+                            :class="{ 'rotate-45': item.open }"></i>
+                    </div>
+
+                    <div class="overflow-hidden transition-all duration-300"
+                        :class="item.open ? 'max-h-40 opacity-100 mt-3' : 'max-h-0 opacity-0'">
+                        <p class="text-base">
+                            {{ item.answer }}
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </ClientOnly>
+    </section>
+    <!--==============================
+              FAQ PART END      
+    ===============================-->
+</template>
+
+<script setup>
+const faqItems = ref([
+  {
+    question: "Is it easy to build a website?",
+    answer:
+      "Absolutely. Funnelliner is for everyone and makes it possible to create a high-quality website without knowing how to code...",
+    open: false,
+  },
+  {
+    question: "Can I create a website without knowing how to code?",
+    answer:
+      "Yes! You can drag and drop any feature and customize it easily...",
+    open: false,
+  },
+  {
+    question: "Is it easy to build a website?",
+    answer:
+      "Absolutely. Funnelliner allows you to drag & drop everything...",
+    open: false,
+  },
+  {
+    question: "Can I create a website without knowing how to code?",
+    answer:
+      "Of course! You can add features visually, and add code only if you want.",
+    open: false,
+  },
+  {
+    question: "Is it easy to build a website?",
+    answer:
+      "Yes, Funnelliner is very easy even for beginners...",
+    open: false,
+  },
+  {
+    question: "Can I create a website without knowing how to code?",
+    answer:
+      "Definitely! The editor is made for everyone.",
+    open: false,
+  },
+])
+
+// Toggle individual FAQ
+const toggle = (index) => {
+  faqItems.value[index].open = !faqItems.value[index].open
+}
+
+</script>
